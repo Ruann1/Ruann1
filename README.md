@@ -25,7 +25,7 @@ Tenho experiência como estagiário Full Stack, atuando no desenvolvimento e man
 
 ## 💼 Experiência
 
-### Estágio Full Stack
+### Estágio Full Stack - WebJump
 
 * Desenvolvimento e manutenção de aplicações web
 * Utilização do Adobe Experience Manager (AEM)
